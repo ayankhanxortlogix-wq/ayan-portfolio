@@ -1,5 +1,6 @@
-# Ignore standalone JARVIS Python project folder
+# Ignore standalone JARVIS Python project folder & large local release zip (hosted via GitHub Releases)
 python/
+downloads/
 .pytest_cache/
 .DS_Store
 Thumbs.db
