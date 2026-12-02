@@ -1,0 +1,5 @@
+# Ignore standalone JARVIS Python project folder
+python/
+.pytest_cache/
+.DS_Store
+Thumbs.db
